@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>CSV ↔ JSON Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>CSV ↔ JSON Converter</h1>
+
+<div class="container">
+
+<div class="box">
+<h3>CSV</h3>
+<textarea id="csvInput" placeholder="Paste CSV here"></textarea>
+</div>
+
+<div class="box">
+<h3>JSON</h3>
+<textarea id="jsonInput" placeholder="JSON output"></textarea>
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="csvToJson()">Convert CSV → JSON</button>
+<button onclick="jsonToCsv()">Convert JSON → CSV</button>
+<button onclick="clearText()">Clear</button>
+
+</div>
+
+<p id="message"></p>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
